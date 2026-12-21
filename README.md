@@ -1,180 +1,79 @@
-<!-- ===================== HEADER BANNER ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:065f46,100:0e7490&height=220&section=header&text=Bradley%20Matera&fontSize=56&fontColor=e6edf3&animation=fadeIn&fontAlignY=36&desc=ERP%20Systems%20%E2%80%A2%20SQL%20%E2%80%A2%20Automation%20%E2%80%A2%20Cloud%20%26%20AI&descAlignY=58&descSize=18" alt="Bradley Matera banner" />
-</p>
+<div align="center">
 
-<!-- ===================== TYPING ANIMATION ===================== -->
-<p align="center">
-  <a href="https://github.com/helmbradleymatera">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=10B981&center=true&vCenter=true&width=640&lines=ERP+Support+Specialist+%40+Helm+Group;Construction+ERP+%7C+Viewpoint+Vista+%7C+SQL+Server;Power+Automate+%2B+Copilot+Studio+Automation;AWS+Certified+%C3%97+2+%7C+Web+Developer+by+Training" alt="Typing SVG" />
-  </a>
-</p>
+<sub>HELM GROUP　 /　 ACCOUNTING TECHNOLOGY　 /　 FREEPORT, IL</sub>
 
-<!-- ===================== QUICK BADGES ===================== -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Helm%20Group-ERP%20Support%20Specialist-065f46?style=for-the-badge&labelColor=0d1117" alt="Helm Group - ERP Support Specialist" />
-  <img src="https://img.shields.io/badge/Location-Freeport%2C%20IL-0e7490?style=for-the-badge&labelColor=0d1117" alt="Freeport, IL" />
-  <img src="https://komarev.com/ghpvc/?username=helmbradleymatera&color=10b981&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
+# Bradley Matera
+
+**ERP Support Specialist**
+
+<kbd>Viewpoint Vista</kbd>　<kbd>SQL Server</kbd>　<kbd>Crystal Reports</kbd>　<kbd>SSRS</kbd>　<kbd>Power Platform</kbd>
+
+</div>
 
 ---
 
-## About Me
+I used to work on roofs. Now I support the software that tracks construction work at **Helm Group**. I help accounting and operations teams troubleshoot Vista, trace report totals back to the source and automate repetitive paperwork.
 
-```yaml
-name:      Bradley Matera
-role:      ERP Support Specialist
-company:   Helm Group  # Accounting Technology
-based_in:  Freeport, Illinois
-education: B.S. Web Development
-certs:
-  - AWS Certified Solutions Architect - Associate
-  - AWS Certified AI Practitioner
-focus:
-  - Construction ERP (Viewpoint Vista)
-  - SQL Server and T-SQL
-  - Reporting (Crystal Reports, SSRS)
-  - Microsoft Power Platform and Copilot Studio
-  - Practical automation and applied AI
+## Where did the extra ten hours come from?
+
+Say a crew logged six hours in the morning and four in the afternoon. Vista shows ten hours, but the job cost report shows twenty. Here’s one way that can happen.
+
+```mermaid
+flowchart LR
+    A["Morning · 6 h"] --> C["Two matches · 12 h"]
+    B["Afternoon · 4 h"] --> D["Two matches · 8 h"]
+    C --> E["Report · 20 h"]
+    D --> E
+    A --> F["Time entries · 10 h"]
+    B --> F
+    classDef source fill:#082a40,stroke:#4fbbca,color:#f1fbff
+    classDef duplicate fill:#fff0cc,stroke:#d69218,color:#533200
+    classDef total fill:#903a18,stroke:#ed9854,color:#ffffff
+    classDef actual fill:#09594f,stroke:#49caba,color:#ffffff
+    class A,B source
+    class C,D duplicate
+    class E total
+    class F actual
 ```
 
-I work where accounting, operations, and software meet. At **Helm Group** I support the ERP platform behind a construction business: troubleshooting user issues, digging into SQL Server data, maintaining reports, and building automations that take repetitive manual work off people's plates.
+*Illustrative example using sample data.*
 
-My background is in web development and cloud architecture, and I'm learning how enterprise construction systems work: job costing, payroll, billing, AP/AR, and the data that ties them together.
+Each time entry matched two rows in a second table. The report added up all four rows. I’d start by finding the join that doubled the hours.
 
-> **My approach:** pick the right tool for the job. Use AI where it actually improves the work, not because it's new.
+| Check | What I look for |
+| :--- | :--- |
+| **01　Vista** | Are we looking at the same company, job, phase and pay period? |
+| **02　SQL Server** | Using read-only T-SQL, where does one time entry first turn into two rows? Does the join include the company and the rest of the key? |
+| **03　Reporting** | Do the detail lines and totals agree with Vista? Does the fix hold up on a second job? |
 
----
+## What I’m working on at Helm
 
-## What I'm Working On
+**ERP support workbench**  
+I’m putting verified SQL examples, troubleshooting notes and Employee Portal checklists in SharePoint so another person can pick up where I left off.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Construction accounting and reporting**  
+I maintain Crystal Reports and build SSRS reports. I’m learning how payroll, billing and job costs fit together, especially when a pay period crosses year-end.
 
-### ERP Support and Data
-- Supporting Viewpoint Vista users across companies and departments
-- Writing and validating read-only T-SQL to answer real business questions
-- Building a verified SQL reference guide for our environment
-- Learning job cost, payroll, and billing data flows end to end
+**Document automation**  
+I’m using Power Automate, Copilot Studio and OCR to extract information and assemble documents in Microsoft 365. I use explicit rules to match records and check amounts.
 
-</td>
-<td width="50%" valign="top">
-
-### Automation and AI
-- Copilot Studio agents and agent flows for document-heavy processes
-- Power Automate workflows with SharePoint and Microsoft 365
-- OCR and document assembly pipelines
-- Writing an internal **"AI at Helm"** newsletter for coworkers
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Reporting
-- Modifying Crystal Reports and tracing values back to their source
-- Building custom SSRS (RDL) reports
-- Making sure report output matches the business definition, not just the query
-
-</td>
-<td width="50%" valign="top">
-
-### Internal Tools
-- An ERP support workbench on SharePoint
-- Documentation and knowledge bases for repeatable support work
-- Employee Portal training and checklist setup
-
-</td>
-</tr>
-</table>
-
----
-
-## Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,cpp&theme=dark" alt="Languages and frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=aws,azure,git,github,vscode,powershell,linux,windows&theme=dark" alt="Cloud and tools" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Viewpoint-Vista-10b981?style=flat-square&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Crystal%20Reports-Reporting-0e7490?style=flat-square&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/SSRS-RDL-0e7490?style=flat-square&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Power%20Automate-Flows-0066FF?style=flat-square&logo=powerautomate&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Copilot%20Studio-Agents-6c47ff?style=flat-square&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/SharePoint-M365-038387?style=flat-square&logo=microsoftsharepoint&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=flat-square&logo=powerbi&logoColor=black&labelColor=0d1117" />
-</p>
-
----
-
-## Certifications
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/AWS-AI%20Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=0d1117" />
-</p>
-
----
-
-## How I Work
-
-| Principle | In practice |
-|---|---|
-| **Evidence first** | Verify with data before answering. A query that runs isn't the same as a correct answer. |
-| **Preserve what works** | Make the smallest reliable change. Don't rebuild working systems. |
-| **Read-only by default** | Investigate safely before touching anything in production. |
-| **Right tool for the job** | Deterministic logic for numbers and matching, AI for language and documents. |
-| **Leave it documented** | Every fix should be easier for the next person to understand. |
-
----
+**AI at Helm**  
+I write an internal newsletter for coworkers about practical uses of AI, where it can go wrong and how to check the results.
 
 <details>
-<summary><b>Things I've picked up in construction ERP (click to expand)</b></summary>
-<br/>
+<summary><strong>Working with me on a Vista issue?</strong></summary>
 
-- A job, a contract, and a phase are different records that are related but not interchangeable.
-- Matching column names don't prove a valid join. Composite keys and company numbers matter.
-- A successful workflow run doesn't prove the business result is correct.
-- Reports often calculate values that don't exist in any single database column.
-- Payroll date ranges can cross calendar years, which changes how you filter.
+Send the screen or report name, the filters you used, what you expected and what you saw. If you can reproduce it, include the shortest steps that get you there.
 
-</details>
-
-<details>
-<summary><b>Currently learning</b></summary>
-<br/>
-
-- Deeper T-SQL: window functions, CTEs, query performance
-- Construction accounting: WIP, retainage, revenue recognition
-- Crystal Reports formulas, subreports, and evaluation order
-- Production-grade agent design in Copilot Studio
+Please use internal support channels for screenshots, payroll details, job numbers and company records.
 
 </details>
 
 ---
 
-## GitHub Stats
+<div align="center">
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=helmbradleymatera&show_icons=true&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=22d3ee&text_color=c9d1d9&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=helmbradleymatera&layout=compact&hide_border=true&bg_color=0d1117&title_color=10b981&text_color=c9d1d9" alt="Top languages" />
-</p>
+**B.S. in Web Development**  
+<sub>AWS Certified Solutions Architect – Associate　 •　 AWS Certified AI Practitioner</sub>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=helmbradleymatera&hide_border=true&background=0d1117&ring=10b981&fire=22d3ee&currStreakLabel=10b981&sideLabels=c9d1d9&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3" alt="GitHub streak" />
-</p>
-
----
-
-<p align="center">
-  <i>Build useful things. Solve real problems. Keep learning.</i>
-</p>
-
-<!-- ===================== FOOTER WAVE ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,50:065f46,100:0d1117&height=120&section=footer" alt="footer" />
-</p>
+</div>
