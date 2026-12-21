@@ -1,16 +1,45 @@
-## Hi there 👋
+# Bradley Matera
 
-<!--
-**helmbradleymatera/helmbradleymatera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | ERP Systems | Cloud & AI
 
-Here are some ideas to get you started:
+I'm a developer and technology professional with a
+background in web development, cloud architecture,
+enterprise systems, and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently working as an ERP Support Specialist at
+Helm Group, supporting enterprise applications,
+SQL Server, integrations, reporting, and business
+process improvements.
+
+## Technical Interests
+
+- Software Engineering & Application Development
+- Cloud Architecture & AWS
+- Artificial Intelligence & LLMs
+- Enterprise Systems & ERP
+- SQL Server & Database Development
+- APIs, Integrations & Automation
+- Technical Problem Solving
+
+## Certifications
+
+- AWS Certified Solutions Architect – Associate
+- AWS Certified AI Practitioner
+
+## Education
+
+Bachelor of Science in Web Development
+
+## What I'm Exploring
+
+Building practical solutions that connect software,
+data, cloud infrastructure, and AI to solve
+real-world problems.
+
+I'm particularly interested in developing systems
+that make complex processes simpler, more reliable,
+and easier to maintain.
+
+---
+
+**Build useful things. Solve real problems. Keep learning.**
